@@ -2,6 +2,8 @@ import torch
 import torch.nn as nn
 
 
+import utils.transport
+import utils.session
 class SelfAttention_v1(nn.Module):
     def __init__(self, d_in, d_out):
         super().__init__()
